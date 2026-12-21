@@ -296,7 +296,7 @@
     const nick = cfg.nickname || "Bốp";
     const date = cfg.birthdayDate || "22/12/2005";
 
-    document.title = "Gửi đến một người đặc biệt...";
+    document.title = "For You ✨";
     document.getElementById("top-wordmark").textContent = `${nick.toUpperCase()} · ${date}`;
     document.getElementById("cover-line-1").textContent = cfg.coverLine1 || `GỬI ${nick.toUpperCase()}`;
     document.getElementById("cover-line-2").textContent = cfg.coverLine2 || name.toUpperCase();
