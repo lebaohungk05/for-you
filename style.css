@@ -369,7 +369,7 @@ a {
   font-family: var(--font-display);
   font-weight: 700;
   font-size: var(--step-display);
-  line-height: 0.98;
+  line-height: 1.14;
   letter-spacing: -0.02em;
   text-transform: uppercase;
   text-align: center;
@@ -387,7 +387,7 @@ a {
   font-family: var(--font-display);
   font-weight: 700;
   font-size: var(--step-head);
-  line-height: 0.96;
+  line-height: 1.16;
   letter-spacing: -0.02em;
   text-transform: uppercase;
   color: var(--ink);
@@ -605,15 +605,14 @@ a {
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: flex-end;
+  justify-content: center;
+  gap: 22px;
 }
 
 .story-page--waterline .waterline-headline {
-  position: absolute;
-  top: 44%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  width: 92%;
+  position: static;
+  transform: none;
+  width: 100%;
   pointer-events: none;
 }
 
@@ -732,25 +731,28 @@ a {
 .cake-stage {
   display: flex;
   justify-content: center;
-  padding: 34px 0 22px;
+  padding: 28px 0 20px;
 }
 
-.cake {
+.cake-photo-wrap {
   display: flex;
   flex-direction: column;
   align-items: center;
+  width: min(320px, 100%);
 }
 
 .candles-row {
   display: flex;
+  justify-content: center;
   gap: 18px;
   z-index: 2;
+  margin-bottom: -4px;
 }
 
 .candle {
   position: relative;
-  width: 20px;
-  height: 54px;
+  width: 18px;
+  height: 46px;
   border: none;
   background: var(--pink-soft);
   cursor: pointer;
@@ -773,11 +775,11 @@ a {
 
 .flame {
   position: absolute;
-  top: -26px;
+  top: -24px;
   left: 50%;
   transform: translateX(-50%);
   width: 14px;
-  height: 24px;
+  height: 22px;
   background: var(--pink-deep);
   -webkit-clip-path: polygon(50% 0%, 100% 65%, 78% 100%, 22% 100%, 0% 65%);
   clip-path: polygon(50% 0%, 100% 65%, 78% 100%, 22% 100%, 0% 65%);
@@ -799,51 +801,16 @@ a {
   }
 }
 
-.cake-tier--top {
-  width: 204px;
-  height: 60px;
-  background: var(--pink);
-  overflow: hidden;
-}
-
-.cake-icing {
-  display: flex;
-  justify-content: space-between;
-  background: var(--white);
-  height: 15px;
-}
-
-.cake-icing span {
-  width: 24px;
-  height: 24px;
-  background: var(--white);
-}
-
-.cake-tier--bottom {
-  width: 266px;
-  height: 76px;
-  background: var(--pink-deep);
-  display: flex;
-  align-items: center;
-  padding-inline: 22px;
-}
-
-.cake-dots {
-  display: flex;
+.cake-photo-frame {
   width: 100%;
-  justify-content: space-between;
+  background: var(--white);
+  padding: 8px;
 }
 
-.cake-dots span {
-  width: 15px;
-  height: 15px;
-  background: var(--pink-soft);
-}
-
-.cake-plate {
-  width: 308px;
-  height: 14px;
-  background: var(--pink-soft);
+.cake-photo-frame img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
 }
 
 .cake-controls {
@@ -881,7 +848,7 @@ a {
 }
 
 .finale-inner .display-title {
-  font-size: clamp(2.8rem, 6.2vw, 5.4rem);
+  font-size: clamp(2.35rem, 6vw, 5rem);
 }
 
 .finale-credits {
@@ -1081,7 +1048,8 @@ a {
   }
 
   .story-page--waterline .waterline-headline {
-    top: 42%;
+    position: static;
+    transform: none;
   }
 }
 
