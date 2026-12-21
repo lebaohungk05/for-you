@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#d81b60" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <title>Mở Quà Sinh Nhật · Trần Trang (Bốp)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Oswald:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <div class="story-shell">
+    <header class="top-bar">
+      <span class="wordmark" id="top-wordmark">BỐP · 22/12/2005</span>
+      <div class="progress-wrap" aria-label="Tiến độ lật trang">
+        <div class="progress-dots" id="progress-dots"></div>
+        <span class="progress-text" id="progress-text">1 / 6</span>
+      </div>
+      <button id="music-toggle-btn" class="btn-small" type="button">Bật nhạc</button>
+    </header>
+
+    <main class="book-stage" id="book-stage">
+      <aside class="stage-rail stage-rail--left" aria-hidden="true">
+        <button class="rail-polaroid rail-polaroid--a" type="button" data-lightbox-index="0" tabindex="-1"><img src="assets/photos/photo-01.jpg" alt="" width="200" height="200" loading="lazy" /></button>
+        <button class="rail-polaroid rail-polaroid--b" type="button" data-lightbox-index="1" tabindex="-1"><img src="assets/photos/photo-02.jpg" alt="" width="200" height="200" loading="lazy" /></button>
+        <button class="rail-polaroid rail-polaroid--b" type="button" data-lightbox-index="2" tabindex="-1"><img src="assets/photos/photo-03.jpg" alt="" width="200" height="200" loading="lazy" /></button>
+        <button class="rail-polaroid rail-polaroid--a" type="button" data-lightbox-index="3" tabindex="-1"><img src="assets/photos/photo-04.jpg" alt="" width="200" height="200" loading="lazy" /></button>
+        <button class="rail-polaroid rail-polaroid--a" type="button" data-lightbox-index="4" tabindex="-1"><img src="assets/photos/photo-05.jpg" alt="" width="200" height="200" loading="lazy" /></button>
+        <button class="rail-polaroid rail-polaroid--b" type="button" data-lightbox-index="5" tabindex="-1"><img src="assets/photos/photo-06.jpg" alt="" width="200" height="200" loading="lazy" /></button>
+        <button class="rail-polaroid rail-polaroid--b" type="button" data-lightbox-index="6" tabindex="-1"><img src="assets/photos/photo-07.jpg" alt="" width="200" height="200" loading="lazy" /></button>
+        <button class="rail-polaroid rail-polaroid--a" type="button" data-lightbox-index="7" tabindex="-1"><img src="assets/photos/photo-08.jpg" alt="" width="200" height="200" loading="lazy" /></button>
+      </aside>
+
+      <div class="book-center">
+      <!-- PAGE 1: GIFT COVER -->
+      <section class="story-page story-page--cover is-active" data-page="0" aria-label="Bìa hộp quà">
+        <div class="ribbon-v" aria-hidden="true"></div>
+        <div class="ribbon-h" aria-hidden="true"></div>
+
+        <div class="cover-grid">
+          <div class="cover-side cover-side--left" aria-hidden="true">
+            <img class="fb-icon fb-icon--float-a" src="assets/icons/blossom.png" alt="" width="40" height="40" />
+            <div class="cover-polaroid cover-polaroid--left">
+              <img id="cover-left-img" src="assets/photos/photo-01.jpg" alt="" width="320" height="320" />
+            </div>
+            <div class="cover-icon-pair">
+              <img class="fb-icon" src="assets/icons/tulip.png" alt="" width="34" height="34" />
+              <img class="fb-icon" src="assets/icons/sparkles.png" alt="" width="30" height="30" />
+            </div>
+          </div>
+
+          <div class="cover-inner">
+            <div class="cover-crest" aria-hidden="true">
+              <img class="fb-icon" src="assets/icons/blossom.png" alt="" width="30" height="30" />
+              <img class="fb-icon" src="assets/icons/tulip.png" alt="" width="30" height="30" />
+              <img class="fb-icon fb-icon--hero" src="assets/icons/princess.png" alt="" width="44" height="44" />
+              <img class="fb-icon" src="assets/icons/tulip.png" alt="" width="30" height="30" />
+              <img class="fb-icon" src="assets/icons/blossom.png" alt="" width="30" height="30" />
+            </div>
+            <h1 class="display-title display-title--light">
+              <span class="line" id="cover-line-1">GỬI BỐP</span>
+              <span class="line" id="cover-line-2">TRẦN TRANG</span>
+            </h1>
+            <p class="page-lead page-lead--light" id="cover-subtitle"></p>
+            <button id="open-gift-btn" class="btn-seal" type="button">
+              <img class="fb-icon fb-icon--btn" src="assets/icons/ribbon.png" alt="" width="24" height="24" />
+              <span>Mở quà</span>
+              <img class="fb-icon fb-icon--btn" src="assets/icons/crown.png" alt="" width="24" height="24" />
+            </button>
+          </div>
+
+          <div class="cover-side cover-side--right" aria-hidden="true">
+            <img class="fb-icon fb-icon--float-b" src="assets/icons/crown.png" alt="" width="40" height="40" />
+            <div class="cover-polaroid cover-polaroid--right">
+              <img id="cover-right-img" src="assets/photos/photo-02.jpg" alt="" width="320" height="320" />
+            </div>
+            <div class="cover-icon-pair">
+              <img class="fb-icon" src="assets/icons/princess.png" alt="" width="36" height="36" />
+              <img class="fb-icon" src="assets/icons/blossom.png" alt="" width="32" height="32" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PAGE 2: WATERLINE GREETING -->
+      <section class="story-page story-page--waterline" data-page="1" aria-label="Lời chào tuổi 21" hidden>
+        <div class="waterline-split">
+          <div class="waterline-headline">
+            <h2 class="display-title display-title--waterline">
+              <span class="line" id="hero-line-1">CHAPTER 21</span>
+              <span class="line line--waterline" id="hero-line-2" data-text="TRAN TRANG">TRAN TRANG</span>
+            </h2>
+          </div>
+          <p class="waterline-lead" id="greeting-text"></p>
+          <div class="page-nav page-nav--light">
+            <button class="btn-ghost-light" type="button" data-action="prev">← Bìa quà</button>
+            <button class="btn-white" type="button" data-action="next">Lật trang tiếp →</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- PAGE 3: WISH 1 -->
+      <section class="story-page story-page--paper" data-page="2" aria-label="Lời chúc thứ nhất" hidden>
+        <div class="motif-strip" aria-hidden="true"></div>
+        <div class="split-body">
+          <div class="split-text">
+            <h2 class="page-heading" id="wish1-title">CHÚC BỐP LUÔN BÌNH AN</h2>
+            <p class="page-lead" id="wish1-text"></p>
+            <div class="page-nav">
+              <button class="btn-outline" type="button" data-action="prev">← Trang trước</button>
+              <button class="btn-primary" type="button" data-action="next">Tiếp tục →</button>
+            </div>
+          </div>
+          <div class="split-media">
+            <button class="photo-card" type="button" id="wish1-photo-btn">
+              <img id="wish1-img" src="assets/photos/photo-01.jpg" alt="" width="800" height="1000" />
+              <span class="photo-caption" id="wish1-caption"></span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- PAGE 4: WISH 2 (CATS) -->
+      <section class="story-page story-page--white" data-page="3" aria-label="Lời chúc thứ hai" hidden>
+        <div class="center-body">
+          <h2 class="page-heading" id="wish2-title">LUÔN CÓ MÈO BÊN CẠNH</h2>
+          <p class="page-lead page-lead--center" id="wish2-text"></p>
+          <div class="cat-trio" id="wish2-photos"></div>
+          <div class="page-nav page-nav--center">
+            <button class="btn-outline" type="button" data-action="prev">← Trang trước</button>
+            <button class="btn-primary" type="button" data-action="next">Đến phần thổi nến →</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- PAGE 5: INTERACTIVE CAKE -->
+      <section class="story-page story-page--paper" data-page="4" aria-label="Thổi nến sinh nhật" hidden>
+        <div class="motif-strip motif-strip--pink" aria-hidden="true"></div>
+        <div class="center-body">
+          <h2 class="page-heading">ƯỚC MỘT ĐIỀU RỒI THỔI NẾN</h2>
+          <p class="page-lead page-lead--center" id="candle-status">Chạm vào từng ngọn nến hoặc bấm nút bên dưới để thổi tắt.</p>
+
+          <div class="cake-stage" aria-label="Bánh sinh nhật tương tác">
+            <div class="cake">
+              <div class="candles-row" id="candles-row"></div>
+              <div class="cake-tier cake-tier--top">
+                <div class="cake-icing">
+                  <span></span><span></span><span></span><span></span><span></span>
+                </div>
+              </div>
+              <div class="cake-tier cake-tier--bottom">
+                <div class="cake-dots">
+                  <span></span><span></span><span></span><span></span><span></span>
+                </div>
+              </div>
+              <div class="cake-plate"></div>
+            </div>
+          </div>
+
+          <div class="cake-controls">
+            <button id="blow-all-btn" class="btn-primary" type="button">Thổi nến</button>
+            <button id="relight-btn" class="btn-outline" type="button" hidden>Thắp lại nến</button>
+          </div>
+
+          <div class="page-nav page-nav--center">
+            <button class="btn-outline" type="button" data-action="prev">← Trang trước</button>
+            <button id="to-finale-btn" class="btn-primary" type="button" data-action="next">Mở trang cuối →</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- PAGE 6: FINALE -->
+      <section class="story-page story-page--finale" data-page="5" aria-label="Trang kết chúc mừng sinh nhật" hidden>
+        <div class="finale-inner">
+          <div class="cover-crest" aria-hidden="true">
+            <img class="fb-icon" src="assets/icons/blossom.png" alt="" width="32" height="32" />
+            <img class="fb-icon" src="assets/icons/crown.png" alt="" width="34" height="34" />
+            <img class="fb-icon fb-icon--hero" src="assets/icons/princess.png" alt="" width="44" height="44" />
+            <img class="fb-icon" src="assets/icons/crown.png" alt="" width="34" height="34" />
+            <img class="fb-icon" src="assets/icons/blossom.png" alt="" width="32" height="32" />
+          </div>
+          <h2 class="display-title display-title--light">
+            <span class="line" id="finale-line-1">HAPPY 21ST</span>
+            <span class="line" id="finale-line-2">TRẦN TRANG</span>
+          </h2>
+          <p class="page-lead page-lead--light" id="finale-text"></p>
+          <div class="page-nav page-nav--center">
+            <button id="finale-confetti-btn" class="btn-white" type="button">Bắn pháo giấy</button>
+            <button class="btn-ghost-light" type="button" data-action="restart">Xem lại từ đầu</button>
+          </div>
+        </div>
+      </section>
+      </div>
+
+      <aside class="stage-rail stage-rail--right" aria-hidden="true">
+        <button class="rail-polaroid rail-polaroid--b" type="button" data-lightbox-index="8" tabindex="-1"><img src="assets/photos/photo-09.jpg" alt="" width="200" height="200" loading="lazy" /></button>
+        <button class="rail-polaroid rail-polaroid--a" type="button" data-lightbox-index="9" tabindex="-1"><img src="assets/photos/photo-10.jpg" alt="" width="200" height="200" loading="lazy" /></button>
+        <button class="rail-polaroid rail-polaroid--a" type="button" data-lightbox-index="10" tabindex="-1"><img src="assets/photos/photo-11.jpg" alt="" width="200" height="200" loading="lazy" /></button>
+        <button class="rail-polaroid rail-polaroid--b" type="button" data-lightbox-index="11" tabindex="-1"><img src="assets/photos/photo-12.jpg" alt="" width="200" height="200" loading="lazy" /></button>
+        <button class="rail-polaroid rail-polaroid--b" type="button" data-lightbox-index="12" tabindex="-1"><img src="assets/photos/photo-13.jpg" alt="" width="200" height="200" loading="lazy" /></button>
+        <button class="rail-polaroid rail-polaroid--a" type="button" data-lightbox-index="13" tabindex="-1"><img src="assets/photos/photo-14.jpg" alt="" width="200" height="200" loading="lazy" /></button>
+        <button class="rail-polaroid rail-polaroid--a" type="button" data-lightbox-index="14" tabindex="-1"><img src="assets/photos/photo-15.jpg" alt="" width="200" height="200" loading="lazy" /></button>
+        <div class="rail-sticker-card rail-polaroid--b">
+          <img class="fb-icon" src="assets/icons/blossom.png" alt="" width="28" height="28" />
+          <img class="fb-icon" src="assets/icons/princess.png" alt="" width="34" height="34" />
+          <img class="fb-icon" src="assets/icons/crown.png" alt="" width="28" height="28" />
+          <img class="fb-icon" src="assets/icons/ribbon.png" alt="" width="28" height="28" />
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Xem ảnh kỷ niệm">
+    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Đóng ảnh">Đóng</button>
+    <div class="lightbox-frame" id="lightbox-frame">
+      <img id="lightbox-img" src="" alt="" />
+      <div class="lightbox-bar">
+        <button id="lightbox-prev" class="btn-outline" type="button" aria-label="Ảnh trước">← Trước</button>
+        <span id="lightbox-counter" class="lightbox-counter">1 / 15</span>
+        <button id="lightbox-next" class="btn-primary" type="button" aria-label="Ảnh tiếp">Tiếp →</button>
+      </div>
+    </div>
+  </div>
+
+  <audio id="bg-audio" loop preload="auto"></audio>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
