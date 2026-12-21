@@ -12,7 +12,7 @@ window.BIRTHDAY_CONFIG = {
   heroLine2: "TRAN TRANG",
   greetingText: "Sau tất cả, điều đáng tự hào nhất không phải là đi nhanh hơn ai, mà là đi qua bao nhiêu chuyện vẫn giữ được sự tử tế, lòng chân thành và một trái tim đầy hy vọng.",
   wish1Title: "DỊU DÀNG VỚI CHÍNH MÌNH",
-  wish1Text: "Tuổi 21 có thể sẽ có những lúc chênh vênh hay sốt ruột khi nhìn quanh, nhưng Bốp ơi: “Hoa có mùa nở, người có vận thời.” Có người tỏa sáng sớm, có người rực rỡ muộn, nhưng ai rồi cũng có mùa xuân riêng. Chậm một chút cũng không sao, miễn là Bốp vẫn giữ được sự tử tế, biết yêu thương bản thân và chưa từng ngừng bước về phía trước.",
+  wish1Text: "Tuổi 21 đôi khi sẽ có những ngày chênh vênh, nhưng Bốp đừng vội sốt ruột khi nhìn quanh nhé. Hoa có mùa nở, người có vận thời — có người tỏa sáng sớm, có người rực rỡ muộn, nhưng ai rồi cũng có một mùa xuân dành riêng cho mình. Chậm lại một nhịp cũng chẳng sao, miễn là Bốp vẫn luôn thương lấy bản thân, giữ trọn sự tử tế và nhẹ nhàng bước tiếp về phía trước.",
   wish1Photo: {
     image: "assets/photos/photo-01.jpg",
     caption: "Góc dễ thương dành cho Bốp",
