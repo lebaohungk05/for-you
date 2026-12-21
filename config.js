@@ -39,8 +39,8 @@ window.BIRTHDAY_CONFIG = {
   ],
   candleCount: 5,
   blownMessage: "Hôm nay là ngày khánh đản của hiền hữu, tại hạ xin kính chúc sinh thần an khang, phúc thọ miên trường, vạn sự như ý. Nguyện cho tuổi mới bình an thuận lợi, tiền đồ rộng mở, tâm an ý vững, gia đạo êm ấm.",
-  finaleLine1: "HAPPY 21ST",
-  finaleLine2: "TRẦN TRANG",
-  finaleText: "Cảm ơn Bốp vì đã luôn là một người bạn thật tuyệt. Chúc cô gái sinh ngày 22/12/2005 bước sang chương 21 thật bình an, rực rỡ và luôn gặp thật nhiều điều dễ thương.",
+  finaleLine1: "Happy Birthday!",
+  finaleLine2: "",
+  finaleText: "Wishing you a day filled with peace, love, and moments that warm your soul. May this year bring you joy from the inside out.",
   musicUrl: ""
 };

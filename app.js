@@ -350,8 +350,10 @@
       trio.appendChild(btn);
     });
 
-    document.getElementById("finale-line-1").textContent = cfg.finaleLine1 || `HAPPY ${cfg.age || 21}ST`;
-    document.getElementById("finale-line-2").textContent = cfg.finaleLine2 || name.toUpperCase();
+    document.getElementById("finale-line-1").textContent = cfg.finaleLine1 || "Happy Birthday!";
+    const finaleL2 = document.getElementById("finale-line-2");
+    finaleL2.textContent = cfg.finaleLine2 !== undefined ? cfg.finaleLine2 : "";
+    finaleL2.hidden = !finaleL2.textContent;
     document.getElementById("finale-text").textContent = cfg.finaleText || "";
   }
 
