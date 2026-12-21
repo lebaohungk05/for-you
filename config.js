@@ -19,7 +19,7 @@ window.BIRTHDAY_CONFIG = {
     alt: "Ảnh ngồi trên bãi cỏ cùng dàn thú bông dễ thương"
   },
   wish2Title: "ÁNH MẶT TRỜI CỦA CHÍNH MÌNH",
-  wish2Text: "Chúc Bốp tuổi mới luôn gặp gỡ những người chân thành, nghiêm túc với ước mơ của mình nhưng vẫn đủ dịu dàng với những ngày mệt mỏi. Hãy luôn là ánh mặt trời của chính mình. Không cần phải rực rỡ hơn bất kỳ ai, chỉ cần lòng mình luôn ấm áp, đủ mạnh mẽ và tự thắp sáng con đường phía trước. Chúc mừng sinh nhật {{cake}} 22/12/2005.",
+  wish2Text: "Chúc Bốp tuổi mới luôn gặp gỡ những người chân thành, nghiêm túc với ước mơ nhưng vẫn đủ dịu dàng mỗi khi mệt mỏi. Mong Bốp luôn là ánh mặt trời của chính mình, không cần phải rực rỡ hơn bất kỳ ai, chỉ cần lòng luôn ấm áp, đủ mạnh mẽ và tự thắp sáng con đường phía trước. Chúc mừng sinh nhật {{cake}} 22/12/2005.",
   albumPhotos: [
     { image: "assets/photos/photo-01.jpg", alt: "Ảnh mèo 1" },
     { image: "assets/photos/photo-02.jpg", alt: "Ảnh mèo 2" },
