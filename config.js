@@ -38,7 +38,7 @@ window.BIRTHDAY_CONFIG = {
     { image: "assets/photos/photo-15.jpg", alt: "Ảnh mèo 15" }
   ],
   candleCount: 5,
-  blownMessage: "Mong mọi điều ước tuổi 21 của Bốp đều sớm thành sự thật. Dù đi qua bao nhiêu ngày giông gió, hãy luôn giữ trong tim một niềm tin thật đẹp nhé.",
+  blownMessage: "Hôm nay là ngày khánh đản của hiền hữu, tại hạ xin kính chúc sinh thần an khang, phúc thọ miên trường, vạn sự như ý. Nguyện cho tuổi mới bình an thuận lợi, tiền đồ rộng mở, tâm an ý vững, gia đạo êm ấm.",
   finaleLine1: "HAPPY 21ST",
   finaleLine2: "TRẦN TRANG",
   finaleText: "Cảm ơn Bốp vì đã luôn là một người bạn thật tuyệt. Chúc cô gái sinh ngày 22/12/2005 bước sang chương 21 thật bình an, rực rỡ và luôn gặp thật nhiều điều dễ thương.",
