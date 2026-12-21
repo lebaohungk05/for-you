@@ -869,7 +869,7 @@ a {
   background: rgba(43, 10, 24, 0.92);
   display: grid;
   place-items: center;
-  padding: 24px;
+  padding: calc(64px + env(safe-area-inset-top)) 16px calc(20px + env(safe-area-inset-bottom));
   z-index: 100;
 }
 
@@ -879,8 +879,9 @@ a {
 
 .lightbox-close {
   position: fixed;
-  top: 20px;
-  right: 20px;
+  top: calc(14px + env(safe-area-inset-top));
+  right: calc(16px + env(safe-area-inset-right));
+  min-height: 44px;
   border: none;
   background: var(--white);
   color: var(--ink);
@@ -900,7 +901,7 @@ a {
 
 .lightbox-frame img {
   width: 100%;
-  max-height: 68dvh;
+  max-height: 60dvh;
   object-fit: contain;
   background: var(--bg);
 }
