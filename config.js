@@ -12,14 +12,14 @@ window.BIRTHDAY_CONFIG = {
   heroLine2: "TRAN TRANG",
   greetingText: "Sau tất cả, điều đáng tự hào nhất không phải là đi nhanh hơn ai, mà là đi qua bao nhiêu chuyện vẫn giữ được sự tử tế, lòng chân thành và một trái tim đầy hy vọng.",
   wish1Title: "DỊU DÀNG VỚI CHÍNH MÌNH",
-  wish1Text: "Tuổi 21 đôi khi sẽ có những ngày chênh vênh, nhưng Bốp đừng vội sốt ruột khi nhìn quanh nhé. Hoa có mùa nở, người có vận thời — có người tỏa sáng sớm, có người rực rỡ muộn, nhưng ai rồi cũng có một mùa xuân dành riêng cho mình. Chậm lại một nhịp cũng chẳng sao, miễn là Bốp vẫn luôn thương lấy bản thân, giữ trọn sự tử tế và nhẹ nhàng bước tiếp về phía trước.",
+  wish1Text: "Tuổi 21 đôi khi sẽ có những ngày chênh vênh, nhưng Bốp ơi, hoa có mùa nở, người có vận thời — có người tỏa sáng sớm, có người rực rỡ muộn, nhưng ai rồi cũng có một mùa xuân dành riêng cho mình. Chậm lại một nhịp cũng chẳng sao, miễn là Bốp vẫn luôn thương lấy bản thân, giữ trọn sự tử tế và nhẹ nhàng bước tiếp về phía trước.",
   wish1Photo: {
     image: "assets/photos/photo-01.jpg",
     caption: "Góc dễ thương dành cho Bốp",
     alt: "Ảnh ngồi trên bãi cỏ cùng dàn thú bông dễ thương"
   },
   wish2Title: "ÁNH MẶT TRỜI CỦA CHÍNH MÌNH",
-  wish2Text: "Chúc Bốp tuổi mới luôn gặp gỡ những người chân thành, nghiêm túc với ước mơ nhưng vẫn đủ dịu dàng mỗi khi mệt mỏi. Mong Bốp luôn là ánh mặt trời của chính mình, không cần phải rực rỡ hơn bất kỳ ai, chỉ cần lòng luôn ấm áp, đủ mạnh mẽ và tự thắp sáng con đường phía trước. Chúc mừng sinh nhật {{cake}} 22/12/2005.",
+  wish2Text: "Chúc Bốp tuổi mới luôn gặp gỡ những người chân thành, nghiêm túc với ước mơ nhưng vẫn đủ dịu dàng mỗi khi mệt mỏi. Mong Bốp luôn là ánh mặt trời của chính mình, không cần phải rực rỡ hơn bất kỳ ai, chỉ cần lòng luôn ấm áp, đủ mạnh mẽ và tự thắp sáng con đường phía trước. Chúc mừng sinh nhật Trần Tổng nhee {{cake}} 22/12/2005.",
   albumPhotos: [
     { image: "assets/photos/photo-01.jpg", alt: "Ảnh mèo 1" },
     { image: "assets/photos/photo-02.jpg", alt: "Ảnh mèo 2" },
